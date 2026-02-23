@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-02-23T01:41:13.294586",
+  "summary": {
+    "total_requests": 33,
+    "unique_ips": 5,
+    "most_active_ip": "203.0.113.5"
+  },
+  "suspicious_activity": {
+    "high_risk_ips": [
+      "203.0.113.5",
+      "192.168.1.100"
+    ],
+    "failed_login_attempts": {
+      "203.0.113.5": 8,
+      "192.168.1.100": 5
+    }
+  },
+  "endpoint_analysis": {
+    "/home": 5,
+    "/login": 13,
+    "/about": 4,
+    "/contact": 2,
+    "/register": 2,
+    "/dashboard": 3,
+    "/profile": 2,
+    "/feedback": 2
+  },
+  "anomaly_detection": [],
+  "threat_predictions": {
+    "potential_targets": [
+      "203.0.113.5",
+      "192.168.1.100"
+    ],
+    "attack_pattern_confidence": {
+      "203.0.113.5": 8,
+      "192.168.1.100": 5
+    }
+  },
+  "ip_threat_scores": {
+    "192.168.1.1": {
+      "threat_score": 44,
+      "geolocation": {
+        "country": "Unknown",
+        "city": "Unknown",
+        "latitude": null,
+        "longitude": null,
+        "region": "Unknown",
+        "org": "Unknown"
+      }
+    },
+    "203.0.113.5": {
+      "threat_score": 71,
+      "geolocation": {
+        "country": "Unknown",
+        "city": "Unknown",
+        "latitude": null,
+        "longitude": null,
+        "region": "Unknown",
+        "org": "Unknown"
+      }
+    },
+    "10.0.0.2": {
+      "threat_score": 42,
+      "geolocation": {
+        "country": "Unknown",
+        "city": "Unknown",
+        "latitude": null,
+        "longitude": null,
+        "region": "Unknown",
+        "org": "Unknown"
+      }
+    },
+    "198.51.100.23": {
+      "threat_score": 44,
+      "geolocation": {
+        "country": "Unknown",
+        "city": "Unknown",
+        "latitude": null,
+        "longitude": null,
+        "region": "Unknown",
+        "org": "Unknown"
+      }
+    },
+    "192.168.1.100": {
+      "threat_score": 65,
+      "geolocation": {
+        "country": "Unknown",
+        "city": "Unknown",
+        "latitude": null,
+        "longitude": null,
+        "region": "Unknown",
+        "org": "Unknown"
+      }
+    }
+  }
+}

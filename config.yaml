@@ -1,0 +1,80 @@
+# Log Analyzer Configuration
+app:
+  name: "Advanced Log Analyzer"
+  version: "2.0.0"
+  debug: false
+  
+# Database settings
+database:
+  type: "sqlite"
+  path: "log_analysis.db"
+  
+# Log parsing settings
+log_parsing:
+  supported_formats:
+    - "apache_common"
+    - "apache_combined" 
+    - "nginx"
+    - "json"
+    - "syslog"
+  default_format: "apache_combined"
+  encoding: "utf-8"
+  
+# Threat detection settings
+threat_detection:
+  thresholds:
+    failed_login_threshold: 3
+    request_rate_threshold: 100
+    anomaly_z_score: 2.5
+  ml_algorithms:
+    - "isolation_forest"
+    - "one_class_svm"
+    - "local_outlier_factor"
+  threat_weights:
+    login_attempts: 0.4
+    unique_endpoints: 0.3
+    request_volume: 0.2
+    time_concentration: 0.1
+    
+# Real-time monitoring
+real_time:
+  enabled: true
+  watch_interval: 1.0
+  alert_threshold: 5
+  
+# Visualization settings
+visualization:
+  theme: "plotly_white"
+  color_palette: "viridis"
+  map_style: "OpenStreetMap"
+  
+# API settings
+api:
+  host: "0.0.0.0"
+  port: 5000
+  cors_enabled: true
+  
+# Dashboard settings
+dashboard:
+  title: "Security Analysis Dashboard"
+  refresh_interval: 5
+  max_display_items: 100
+  
+# Logging settings
+logging:
+  level: "INFO"
+  file: "log_analyzer.log"
+  max_size: "10MB"
+  backup_count: 5
+  
+# Geolocation settings
+geolocation:
+  provider: "ipapi"
+  cache_enabled: true
+  cache_ttl: 3600
+  
+# Alert settings
+alerts:
+  email_enabled: false
+  webhook_enabled: false
+  console_enabled: true
